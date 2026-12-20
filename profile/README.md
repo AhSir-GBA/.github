@@ -32,10 +32,10 @@
 
 | 版本 | 更新重点 | 安装包 |
 |---|---|---|
-| **v1.10** · 最新 | 下载前可以改文件名了 | [FDM-Setup-0.1.24-v1.10.exe](https://github.com/AhSir-GBA/fdm/releases/download/v1.10/FDM-Setup-0.1.24-v1.10.exe) |
+| **0.1.25** · 最新 | 下载弹窗新增「浏览器下载」开关，版本号统一 | [FDM-Setup-0.1.25.exe](https://github.com/AhSir-GBA/fdm/releases/download/0.1.25/FDM-Setup-0.1.25.exe) |
+| v1.10 | 下载前可以改文件名了 | [FDM-Setup-0.1.24-v1.10.exe](https://github.com/AhSir-GBA/fdm/releases/download/v1.10/FDM-Setup-0.1.24-v1.10.exe) |
 | v1.09 | 下载结果和浏览器不一致的问题修掉了 | [FDM-Setup-0.1.24-v1.09.exe](https://github.com/AhSir-GBA/fdm/releases/download/v1.09/FDM-Setup-0.1.24-v1.09.exe) |
 | v1.08 | 内网 HTTPS 设备不再报「连接失败」 | [FDM-Setup-0.1.23-v1.08.exe](https://github.com/AhSir-GBA/fdm/releases/download/v1.08/FDM-Setup-0.1.23-v1.08.exe) |
-| v1.07 | 新增繁體中文介面 | [FDM-Setup-0.1.22-v1.07.exe](https://github.com/AhSir-GBA/fdm/releases/download/v1.07/FDM-Setup-0.1.22-v1.07.exe) |
 <!-- FDM:END -->
 
 > 安装包未做代码签名，Windows 提示「未知发布者」时点 **更多信息 → 仍要运行**。
@@ -49,7 +49,7 @@
 
 | 仓库 | 说明 | 语言 | Star | 最近更新 |
 |---|---|---|---|---|
-| **[fdm](https://github.com/AhSir-GBA/fdm)** | FDM - 面向 Windows 的高速多线程下载管理器 · 安装包下载 | — | 0 | 2026-12-16 |
+| **[fdm](https://github.com/AhSir-GBA/fdm)** | FDM - 面向 Windows 的高速多线程下载管理器 · 安装包下载 | — | 0 | 2026-12-20 |
 | **[desktop-multitool](https://github.com/AhSir-GBA/desktop-multitool)** | Windows 桌面小组件工具栏：计时器 / 系统监控 / 系统信息 / 桌面动画 / 日历 / 计算器 | — | 0 | 2026-12-15 |
 <!-- REPOS:END -->
 

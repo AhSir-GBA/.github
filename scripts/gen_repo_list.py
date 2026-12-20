@@ -100,10 +100,12 @@ def build_releases():
     if not rels:
         return "| 版本 | 更新重点 | 安装包 |\n|---|---|---|\n| _暂无发布_ | | |"
 
-    # 按版本号而不是创建时间排序：补历史版本时创建时间会乱序
+    # From 0.1.25 the release tag is the app version (e.g. 0.1.25), while old
+    # releases used v1.xx. Numeric sorting across those schemes would put v1.10
+    # above 0.1.25, so order by publish time (falling back to the tag numbers).
     def vkey(r):
-        nums = re.findall(r"\d+", r["tag_name"])
-        return [int(n) for n in nums]
+        nums = [int(n) for n in re.findall(r"\d+", r["tag_name"])]
+        return (r.get("published_at") or r.get("created_at") or "", nums)
 
     rels.sort(key=vkey, reverse=True)
     lines = ["| 版本 | 更新重点 | 安装包 |", "|---|---|---|"]
